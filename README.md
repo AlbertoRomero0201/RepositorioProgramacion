@@ -20,5 +20,7 @@ Repositorio donde se subirán ficheros relacionados con la asignatura de program
 
 Los ejercicios estarán contenidos en sus propios paquetes de java dentro de la carpeta "Ejercicios" de modo que sea más sencillo descargar y agregarlos a cualquier entorno de desarrollo sin problemas.
 
+En caso de no querer descargar el paquete entero, los ejercicios están dentro de la carpeta de cada proyecto. Cada carpeta en su interior es un paquete con sus respectivas clases (Ejercicios) dentro.
+
 </body>
 </html>
