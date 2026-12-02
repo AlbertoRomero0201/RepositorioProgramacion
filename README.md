@@ -18,5 +18,7 @@
 
 Repositorio donde se subirán ficheros relacionados con la asignatura de programación
 
+Los ejercicios estarán contenidos en sus propios paquetes de java dentro de la carpeta "Ejercicios" de modo que sea más sencillo descargar y agregarlos a cualquier entorno de desarrollo sin problemas.
+
 </body>
 </html>
